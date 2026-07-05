@@ -1,0 +1,10 @@
+{
+  "name": "visibilidade360-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deploy exclusivo do site Visibilidade360 para marcosfava.com.br/meusitehostinger/visibilidade360, via ferramenta compartilhada em _deploy.",
+  "scripts": {
+    "deploy": "node deploy.mjs"
+  }
+}
